@@ -1,16 +1,137 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Mahi1729/Mahi1729** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! I'm Mahi
 
-Here are some ideas to get you started:
+### Developer | Problem Solver | Lifelong Learner
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building projects, solving problems, and turning ideas into useful products.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahi-singh-ms1729/)
+[![GitHub](https://img.shields.io/badge/GitHub-Mahi1729-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mahi1729)
+
+</div>
+
+---
+
+## 🌟 About Me
+
+I enjoy breaking down complex problems and turning ideas into working software. I am exploring full-stack development while solving real world problems.
+
+- 💻 Building with **React, JavaScript, Node.js, Express.js, and MongoDB**
+- 🤖 Exploring **Machine Learning and AI-powered applications**
+- 🧩 **800+ problems solved** across competitive programming platforms
+- 📈 **LeetCode Rating: 1650+**
+- 🌱 Learning by building, experimenting, and improving continuously
+
+> **My philosophy:** Embrace the beautiful mess that you are.
+
+---
+
+## 🎯 Current Focus
+
+```text
+Role            : Aspiring software engineer
+
+Building        : Full-Stack Web Applications
+                  Problem-Solving Projects
+
+Learning        : React
+                  Node.js
+                  Express.js
+                  MongoDB
+
+DSA             : 900+ Problems Solved
+LeetCode rating : 1650+
+
+Goal            : Build useful products, strengthen my fundamentals,
+                  and become a better engineer one project at a time.
+
+Fun Fact        : I sometimes debug by explaining the code to myself,
+                  and the bug usually gets embarrassed and leaves.
+```
+
+---
+
+## 💻 Technology Arsenal
+
+### Languages & Core Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,java,js,python" alt="C++, Java, JavaScript, Python" />
+</p>
+
+### Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb" alt="HTML, CSS, React, Node.js, Express.js, MongoDB" />
+</p>
+
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What I Built | Tech |
+| --- | --- | --- |
+| [📰 **Fake News Detection**](https://github.com/Mahi1729/fake-news-detection) | An NLP and Machine Learning project that processes news content and classifies it as Fake or Real using text preprocessing and TF-IDF-based feature extraction. | Python, Scikit-learn, Pandas, NumPy, NLP |
+| 🔥 **BlazeGuard** | A forest fire prediction project built around data-driven analysis and machine learning. It aims to identify patterns associated with fire risk and support early prediction. <br /><br />🚧 Repository coming soon. | Python, Scikit-learn, Pandas, NumPy, REST APIs |
+| 🤖 **Teeki** | An AI assistant project focused on creating an interactive and useful user experience by combining modern frontend development with AI-powered functionality. <br /><br />🚧 Currently building. | React, JavaScript, AI |
+
+---
+
+## 🧠 Beyond the Projects
+
+```text
+Problems Solved  : 800+
+LeetCode Rating  : 1650+
+Focus            : Data Structures & Algorithms
+                   Problem Solving
+                   Competitive Programming
+```
+
+For me, problem solving is not just about increasing the problem count. It is about learning how to approach unfamiliar problems, break them into smaller pieces, and develop efficient solutions.
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Mahi1729&show_icons=true&hide_border=true" alt="Mahi's GitHub Stats" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahi1729&layout=compact&hide_border=true" alt="Mahi's Top Languages" height="165"/>
+
+</div>
+
+## 🌐 Connect & Collaborate
+
+I am open to learning from other developers, discussing interesting ideas, and collaborating on meaningful projects.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahi_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahi-singh-ms1729/)
+[![GitHub](https://img.shields.io/badge/GitHub-Mahi1729-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mahi1729)
+
+---
+
+## 💭 Random Dev Quote
+
+> "Life is magical !!"
+>
+> — Mahi:)
+
+<div align="center">
+
+---
+
+🚀 **Building • Learning • Debugging • Improving**
+
+_From solving one problem to building something bigger — one commit at a time._
+
+Made with ❤️ and ☕ by Mahi
+
+</div>
