@@ -118,20 +118,14 @@ I am open to learning from other developers, discussing interesting ideas, and c
 
 ---
 
-## 💭 Random Dev Quote
-
-> "Life is magical !!"
->
-> — Mahi:)
-
 <div align="center">
 
 ---
 
 🚀 **Building • Learning • Debugging • Improving**
 
-_From solving one problem to building something bigger — one commit at a time._
+_Life is magical ❤️
 
-Made with ❤️ and ☕ by Mahi
+Made with 🪄 and ☕ by Mahi
 
 </div>
