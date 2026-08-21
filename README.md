@@ -102,21 +102,19 @@ For me, problem solving is not just about increasing the problem count. It is ab
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=ansh0014&color=6366F1&style=for-the-badge&label=PROFILE+VIEWS)
-[![GitHub followers](https://img.shields.io/github/followers/ansh0014?style=for-the-badge&color=6366F1&labelColor=0D1117)](https://github.com/ansh0014?tab=followers)
-[![GitHub Stars](https://img.shields.io/github/stars/ansh0014?style=for-the-badge&color=6366F1&labelColor=0D1117)](https://github.com/ansh0014?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=Mahi1729&color=6366F1&style=for-the-badge&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/Mahi1729?style=for-the-badge&color=6366F1&labelColor=0D1117)](https://github.com/Mahi1729?tab=followers)
+[![GitHub Stars](https://img.shields.io/github/stars/Mahi1729?style=for-the-badge&color=6366F1&labelColor=0D1117)](https://github.com/Mahi1729?tab=repositories)
 
 <br/>
 
 ### 📈 GitHub Stats
 
-![Total Contributions](https://img.shields.io/badge/TOTAL_CONTRIBUTIONS-413+-6366F1?style=for-the-badge&labelColor=0D1117)
+![Total Contributions](https://img.shields.io/badge/TOTAL_CONTRIBUTIONS-100+-6366F1?style=for-the-badge&labelColor=0D1117)
 ![Public Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Mahi1729&query=$.public_repos&style=for-the-badge&color=6366F1&labelColor=0D1117&label=PUBLIC+REPOS)
-![Account Age](https://img.shields.io/badge/ACCOUNT_AGE-2+Years-6366F1?style=for-the-badge&labelColor=0D1117)
-
 <br/>
 
-### �📊 GitHub Contributions
+### 📊 GitHub Contributions
 
 <p align="center">
   <img src="https://ghchart.rshah.org/6366F1/Mahi1729" alt="GitHub Contribution Chart" width="100%"/>
