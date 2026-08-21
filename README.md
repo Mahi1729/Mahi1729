@@ -1,5 +1,4 @@
 <div align="center">
-<<<<<<< HEAD
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,45:a21caf,75:db2777,100:f472b6&height=220&section=header&text=Mahi%20Singh&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9C%A8%20building%20little%20wonders%20with%20code%20%E2%9C%A8&descAlignY=62&descSize=18" alt="Mahi Singh - magical purple and pink header" width="100%" />
 
   # Hi, I am Mahi 🧚‍♀️
