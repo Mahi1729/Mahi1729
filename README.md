@@ -98,16 +98,37 @@ Focus            : Data Structures & Algorithms
 For me, problem solving is not just about increasing the problem count. It is about learning how to approach unfamiliar problems, break them into smaller pieces, and develop efficient solutions.
 
 ---
-
 ## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Mahi1729&show_icons=true&hide_border=true" alt="Mahi's GitHub Stats" height="165"/>
+![Profile Views](https://komarev.com/ghpvc/?username=ansh0014&color=6366F1&style=for-the-badge&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/ansh0014?style=for-the-badge&color=6366F1&labelColor=0D1117)](https://github.com/ansh0014?tab=followers)
+[![GitHub Stars](https://img.shields.io/github/stars/ansh0014?style=for-the-badge&color=6366F1&labelColor=0D1117)](https://github.com/ansh0014?tab=repositories)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahi1729&layout=compact&hide_border=true" alt="Mahi's Top Languages" height="165"/>
+<br/>
+
+### 📈 GitHub Stats
+
+![Total Contributions](https://img.shields.io/badge/TOTAL_CONTRIBUTIONS-413+-6366F1?style=for-the-badge&labelColor=0D1117)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Mahi1729&query=$.public_repos&style=for-the-badge&color=6366F1&labelColor=0D1117&label=PUBLIC+REPOS)
+![Account Age](https://img.shields.io/badge/ACCOUNT_AGE-2+Years-6366F1?style=for-the-badge&labelColor=0D1117)
+
+<br/>
+
+### �📊 GitHub Contributions
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/6366F1/Mahi1729" alt="GitHub Contribution Chart" width="100%"/>
+</p>
+
+<br/>
+
+**💻 Check out my repositories to see my work! 👇**
 
 </div>
+
+---
 
 ## 🌐 Connect & Collaborate
 
